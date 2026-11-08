@@ -1,7 +1,3 @@
-// Settings live in com.apple.replayd (Settings, or defaults).
-// RPEnabled defaults to on when the key is absent.
-// RPHighFPSCapture, RPHEVCCapture, and RPHDR10Capture default to off.
-
 #import <AVFoundation/AVFoundation.h>
 #import <CoreMedia/CoreMedia.h>
 #import <Foundation/Foundation.h>
